@@ -2,7 +2,7 @@
 
 PowerShell scripts to **run several MetaTrader 5 terminals on one Windows VPS**: one terminal per account or broker, each in its own folder in portable mode, all started automatically after sign-in, restarted if one closes, checked for memory use and backed up.
 
-Full step-by-step guide: **[How to Run Multiple MT5 Terminals on One Windows VPS](ARTICLE-URL)**
+Full step-by-step guide: **[How to Run Multiple MT5 Terminals on One Windows VPS]( https://www.winserver.net/blog/URL スラッグmultiple-mt5-terminals-windows-vps)**
 
 ## Why separate terminals?
 
